@@ -1,0 +1,633 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AR_DIRECTV_SPORTS" tvg-name="AR: DIRECTV SPORTS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ar/AR_DIRECTV_SPORTS.png" group-title="AR",AR: DIRECTV SPORTS
+https://na-east-edge01.ic4a.top/AR_DIRECTV_SPORTS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="AR_DIRECTV_SPORTS_2" tvg-name="AR: DIRECTV SPORTS 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ar/AR_DIRECTV_SPORTS_2.png" group-title="AR",AR: DIRECTV SPORTS 2
+https://na-east-edge01.ic4a.top/AR_DIRECTV_SPORTS_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="AR_ESPN_PREMIUM" tvg-name="AR: ESPN PREMIUM" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ar/AR_ESPN_PREMIUM.png" group-title="AR",AR: ESPN PREMIUM
+https://na-east-edge01.ic4a.top/AR_ESPN_PREMIUM/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="AR_TNT_SPORTS_PREMIUM" tvg-name="AR: TNT SPORTS PREMIUM" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ar/AR_TNT_SPORTS_PREMIUM.png" group-title="AR",AR: TNT SPORTS PREMIUM
+https://na-east-edge01.ic4a.top/AR_TNT_SPORTS_PREMIUM/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="AR_TYC_SPORTS" tvg-name="AR: TYC SPORTS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ar/AR_TYC_SPORTS.png" group-title="AR",AR: TYC SPORTS
+https://na-east-edge01.ic4a.top/AR_TYC_SPORTS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="AU_BEIN_SPORTS_1" tvg-name="AU: BEIN SPORTS 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/au/AU_BEIN_SPORTS_1.png" group-title="AU",AU: BEIN SPORTS 1
+https://na-east-edge01.ic4a.top/AU_BEIN_SPORTS_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="AU_BEIN_SPORTS_2" tvg-name="AU: BEIN SPORTS 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/au/AU_BEIN_SPORTS_2.png" group-title="AU",AU: BEIN SPORTS 2
+https://na-east-edge01.ic4a.top/AU_BEIN_SPORTS_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="AU_BEIN_SPORTS_3" tvg-name="AU: BEIN SPORTS 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/au/AU_BEIN_SPORTS_3.png" group-title="AU",AU: BEIN SPORTS 3
+https://na-east-edge01.ic4a.top/AU_BEIN_SPORTS_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="AU_FOX_SPORTS_501" tvg-name="AU: FOX SPORTS 501" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/au/AU_FOX_SPORTS_501.png" group-title="AU",AU: FOX SPORTS 501
+https://na-east-edge01.ic4a.top/AU_FOX_SPORTS_501/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="AU_FOX_SPORTS_502" tvg-name="AU: FOX SPORTS 502" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/au/AU_FOX_SPORTS_502.png" group-title="AU",AU: FOX SPORTS 502
+https://na-east-edge01.ic4a.top/AU_FOX_SPORTS_502/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="AU_FOX_SPORTS_503" tvg-name="AU: FOX SPORTS 503" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/au/AU_FOX_SPORTS_503.png" group-title="AU",AU: FOX SPORTS 503
+https://na-east-edge01.ic4a.top/AU_FOX_SPORTS_503/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="AU_FOX_SPORTS_504" tvg-name="AU: FOX SPORTS 504" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/au/AU_FOX_SPORTS_504.png" group-title="AU",AU: FOX SPORTS 504
+https://na-east-edge01.ic4a.top/AU_FOX_SPORTS_504/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="AU_FOX_SPORTS_505" tvg-name="AU: FOX SPORTS 505" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/au/AU_FOX_SPORTS_505.png" group-title="AU",AU: FOX SPORTS 505
+https://na-east-edge01.ic4a.top/AU_FOX_SPORTS_505/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="AU_FOX_SPORTS_506" tvg-name="AU: FOX SPORTS 506" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/au/AU_FOX_SPORTS_506.png" group-title="AU",AU: FOX SPORTS 506
+https://na-east-edge01.ic4a.top/AU_FOX_SPORTS_506/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="AU_FOX_SPORTS_507" tvg-name="AU: FOX SPORTS 507" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/au/AU_FOX_SPORTS_507.png" group-title="AU",AU: FOX SPORTS 507
+https://na-east-edge01.ic4a.top/AU_FOX_SPORTS_507/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BE_DAZN_1" tvg-name="BE: DAZN 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/be/BE_DAZN_1.png" group-title="BE",BE: DAZN 1
+https://na-east-edge01.ic4a.top/BE_DAZN_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BE_DAZN_2" tvg-name="BE: DAZN 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/be/BE_DAZN_2.png" group-title="BE",BE: DAZN 2
+https://na-east-edge01.ic4a.top/BE_DAZN_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BE_VOO_SPORT_WORLD_1" tvg-name="BE: VOO SPORT WORLD 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/be/BE_VOO_SPORT_WORLD_1.png" group-title="BE",BE: VOO SPORT WORLD 1
+https://na-east-edge01.ic4a.top/BE_VOO_SPORT_WORLD_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BE_VOO_SPORT_WORLD_1" tvg-name="BE: VOO SPORT WORLD 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/be/BE_VOO_SPORT_WORLD_1.png" group-title="BE",BE: VOO SPORT WORLD 1
+https://na-east-edge01.ic4a.top/BE_VOO_SPORT_WORLD_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BR_COMBATE" tvg-name="BR: COMBATE" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/br/BR_COMBATE.png" group-title="BR",BR: COMBATE
+https://na-east-edge01.ic4a.top/BR_COMBATE/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BR_ESPN" tvg-name="BR: ESPN" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/br/BR_ESPN.png" group-title="BR",BR: ESPN
+https://na-east-edge01.ic4a.top/BR_ESPN/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BR_ESPN_2" tvg-name="BR: ESPN 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/br/BR_ESPN_2.png" group-title="BR",BR: ESPN 2
+https://na-east-edge01.ic4a.top/BR_ESPN_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BR_ESPN_4" tvg-name="BR: ESPN 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/br/BR_ESPN_4.png" group-title="BR",BR: ESPN 4
+https://na-east-edge01.ic4a.top/BR_ESPN_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BR_ESPN_5" tvg-name="BR: ESPN 5" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/br/BR_ESPN_5.png" group-title="BR",BR: ESPN 5
+https://na-east-edge01.ic4a.top/BR_ESPN_5/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BR_PREMIERE" tvg-name="BR: PREMIERE" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/br/BR_PREMIERE.png" group-title="BR",BR: PREMIERE
+https://na-east-edge01.ic4a.top/BR_PREMIERE/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BR_PREMIERE_2" tvg-name="BR: PREMIERE 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/br/BR_PREMIERE_2.png" group-title="BR",BR: PREMIERE 2
+https://na-east-edge01.ic4a.top/BR_PREMIERE_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BR_PREMIERE_3" tvg-name="BR: PREMIERE 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/br/BR_PREMIERE_3.png" group-title="BR",BR: PREMIERE 3
+https://na-east-edge01.ic4a.top/BR_PREMIERE_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BR_PREMIERE_4" tvg-name="BR: PREMIERE 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/br/BR_PREMIERE_4.png" group-title="BR",BR: PREMIERE 4
+https://na-east-edge01.ic4a.top/BR_PREMIERE_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BR_PREMIERE_CLUBES" tvg-name="BR: PREMIERE CLUBES" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/br/BR_PREMIERE_CLUBES.png" group-title="BR",BR: PREMIERE CLUBES
+https://na-east-edge01.ic4a.top/BR_PREMIERE_CLUBES/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BR_SPORTV" tvg-name="BR: SPORTV" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/br/BR_SPORTV.png" group-title="BR",BR: SPORTV
+https://na-east-edge01.ic4a.top/BR_SPORTV/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BR_SPORTV_2" tvg-name="BR: SPORTV 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/br/BR_SPORTV_2.png" group-title="BR",BR: SPORTV 2
+https://na-east-edge01.ic4a.top/BR_SPORTV_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="BR_SPORTV_3" tvg-name="BR: SPORTV 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/br/BR_SPORTV_3.png" group-title="BR",BR: SPORTV 3
+https://na-east-edge01.ic4a.top/BR_SPORTV_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_ESPN_THE_OCHO" tvg-name="CA: ESPN THE OCHO" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_ESPN_THE_OCHO.png" group-title="CA",CA: ESPN THE OCHO
+https://na-east-edge01.ic4a.top/CA_ESPN_THE_OCHO/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_RDS" tvg-name="CA: RDS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_RDS.png" group-title="CA",CA: RDS
+https://na-east-edge01.ic4a.top/CA_RDS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_RDS_2" tvg-name="CA: RDS 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_RDS_2.png" group-title="CA",CA: RDS 2
+https://na-east-edge01.ic4a.top/CA_RDS_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_RDS_INFO" tvg-name="CA: RDS INFO" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_RDS_INFO.png" group-title="CA",CA: RDS INFO
+https://na-east-edge01.ic4a.top/CA_RDS_INFO/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_SPORTSNET_360" tvg-name="CA: SPORTSNET 360" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_SPORTSNET_360.png" group-title="CA",CA: SPORTSNET 360
+https://na-east-edge01.ic4a.top/CA_SPORTSNET_360/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_SPORTSNET_EAST" tvg-name="CA: SPORTSNET EAST" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_SPORTSNET_EAST.png" group-title="CA",CA: SPORTSNET EAST
+https://na-east-edge01.ic4a.top/CA_SPORTSNET_EAST/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_SPORTSNET_ONE" tvg-name="CA: SPORTSNET ONE" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_SPORTSNET_ONE.png" group-title="CA",CA: SPORTSNET ONE
+https://na-east-edge01.ic4a.top/CA_SPORTSNET_ONE/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_SPORTSNET_ONTARIO" tvg-name="CA: SPORTSNET ONTARIO" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_SPORTSNET_ONTARIO.png" group-title="CA",CA: SPORTSNET ONTARIO
+https://na-east-edge01.ic4a.top/CA_SPORTSNET_ONTARIO/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_SPORTSNET_PACIFIC" tvg-name="CA: SPORTSNET PACIFIC" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_SPORTSNET_PACIFIC.png" group-title="CA",CA: SPORTSNET PACIFIC
+https://na-east-edge01.ic4a.top/CA_SPORTSNET_PACIFIC/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_SPORTSNET_WEST" tvg-name="CA: SPORTSNET WEST" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_SPORTSNET_WEST.png" group-title="CA",CA: SPORTSNET WEST
+https://na-east-edge01.ic4a.top/CA_SPORTSNET_WEST/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_TSN_1" tvg-name="CA: TSN 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_TSN_1.png" group-title="CA",CA: TSN 1
+https://na-east-edge01.ic4a.top/CA_TSN_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_TSN_2" tvg-name="CA: TSN 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_TSN_2.png" group-title="CA",CA: TSN 2
+https://na-east-edge01.ic4a.top/CA_TSN_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_TSN_3" tvg-name="CA: TSN 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_TSN_3.png" group-title="CA",CA: TSN 3
+https://na-east-edge01.ic4a.top/CA_TSN_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_TSN_4" tvg-name="CA: TSN 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_TSN_4.png" group-title="CA",CA: TSN 4
+https://na-east-edge01.ic4a.top/CA_TSN_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_TSN_5" tvg-name="CA: TSN 5" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_TSN_5.png" group-title="CA",CA: TSN 5
+https://na-east-edge01.ic4a.top/CA_TSN_5/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_TVA_SPORTS" tvg-name="CA: TVA SPORTS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_TVA_SPORTS.png" group-title="CA",CA: TVA SPORTS
+https://na-east-edge01.ic4a.top/CA_TVA_SPORTS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CA_TVA_SPORTS_2" tvg-name="CA: TVA SPORTS 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/ca/CA_TVA_SPORTS_2.png" group-title="CA",CA: TVA SPORTS 2
+https://na-east-edge01.ic4a.top/CA_TVA_SPORTS_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CO_WIN_SPORT" tvg-name="CO: WIN SPORT" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/co/CO_WIN_SPORT.png" group-title="CO",CO: WIN SPORT
+https://na-east-edge01.ic4a.top/CO_WIN_SPORT/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="CO_WIN_SPORT_PLUS" tvg-name="CO: WIN SPORT PLUS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/co/CO_WIN_SPORT_PLUS.png" group-title="CO",CO: WIN SPORT PLUS
+https://na-east-edge01.ic4a.top/CO_WIN_SPORT_PLUS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_DAZN_1" tvg-name="DE: DAZN 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_DAZN_1.png" group-title="DE",DE: DAZN 1
+https://na-east-edge01.ic4a.top/DE_DAZN_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_DAZN_2" tvg-name="DE: DAZN 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_DAZN_2.png" group-title="DE",DE: DAZN 2
+https://na-east-edge01.ic4a.top/DE_DAZN_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_EUROSPORT_1" tvg-name="DE: EUROSPORT 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_EUROSPORT_1.png" group-title="DE",DE: EUROSPORT 1
+https://na-east-edge01.ic4a.top/DE_EUROSPORT_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_EUROSPORT_2" tvg-name="DE: EUROSPORT 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_EUROSPORT_2.png" group-title="DE",DE: EUROSPORT 2
+https://na-east-edge01.ic4a.top/DE_EUROSPORT_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_1" tvg-name="DE: SKY SPORT 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_1.png" group-title="DE",DE: SKY SPORT 1
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_10" tvg-name="DE: SKY SPORT 10" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_10.png" group-title="DE",DE: SKY SPORT 10
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_10/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_2" tvg-name="DE: SKY SPORT 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_2.png" group-title="DE",DE: SKY SPORT 2
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_3" tvg-name="DE: SKY SPORT 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_3.png" group-title="DE",DE: SKY SPORT 3
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_4" tvg-name="DE: SKY SPORT 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_4.png" group-title="DE",DE: SKY SPORT 4
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_5" tvg-name="DE: SKY SPORT 5" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_5.png" group-title="DE",DE: SKY SPORT 5
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_5/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_6" tvg-name="DE: SKY SPORT 6" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_6.png" group-title="DE",DE: SKY SPORT 6
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_6/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_7" tvg-name="DE: SKY SPORT 7" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_7.png" group-title="DE",DE: SKY SPORT 7
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_7/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_8" tvg-name="DE: SKY SPORT 8" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_8.png" group-title="DE",DE: SKY SPORT 8
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_8/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_9" tvg-name="DE: SKY SPORT 9" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_9.png" group-title="DE",DE: SKY SPORT 9
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_9/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_AUSTRIA" tvg-name="DE: SKY SPORT AUSTRIA" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_AUSTRIA.png" group-title="DE",DE: SKY SPORT AUSTRIA
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_AUSTRIA/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_BUNDESLIGA" tvg-name="DE: SKY SPORT BUNDESLIGA" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_BUNDESLIGA.png" group-title="DE",DE: SKY SPORT BUNDESLIGA
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_BUNDESLIGA/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_F1" tvg-name="DE: SKY SPORT F1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_F1.png" group-title="DE",DE: SKY SPORT F1
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_F1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_GOLF" tvg-name="DE: SKY SPORT GOLF" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_GOLF.png" group-title="DE",DE: SKY SPORT GOLF
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_GOLF/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_MIX" tvg-name="DE: SKY SPORT MIX" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_MIX.png" group-title="DE",DE: SKY SPORT MIX
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_MIX/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_PREMIER_LEAGUE" tvg-name="DE: SKY SPORT PREMIER LEAGUE" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_PREMIER_LEAGUE.png" group-title="DE",DE: SKY SPORT PREMIER LEAGUE
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_PREMIER_LEAGUE/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_TENNIS" tvg-name="DE: SKY SPORT TENNIS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_TENNIS.png" group-title="DE",DE: SKY SPORT TENNIS
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_TENNIS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DE_SKY_SPORT_TOP_EVENT" tvg-name="DE: SKY SPORT TOP EVENT" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/de/DE_SKY_SPORT_TOP_EVENT.png" group-title="DE",DE: SKY SPORT TOP EVENT
+https://na-east-edge01.ic4a.top/DE_SKY_SPORT_TOP_EVENT/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DK_EUROSPORT_1" tvg-name="DK: EUROSPORT 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/dk/DK_EUROSPORT_1.png" group-title="DK",DK: EUROSPORT 1
+https://na-east-edge01.ic4a.top/DK_EUROSPORT_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DK_TV3_PLUS" tvg-name="DK: TV3 PLUS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/dk/DK_TV3_PLUS.png" group-title="DK",DK: TV3 PLUS
+https://na-east-edge01.ic4a.top/DK_TV3_PLUS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="DK_TV3_SPORT" tvg-name="DK: TV3 SPORT" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/dk/DK_TV3_SPORT.png" group-title="DK",DK: TV3 SPORT
+https://na-east-edge01.ic4a.top/DK_TV3_SPORT/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_DAZN_1" tvg-name="ES: DAZN 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_DAZN_1.png" group-title="ES",ES: DAZN 1
+https://na-east-edge01.ic4a.top/ES_DAZN_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_DAZN_2" tvg-name="ES: DAZN 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_DAZN_2.png" group-title="ES",ES: DAZN 2
+https://na-east-edge01.ic4a.top/ES_DAZN_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_DAZN_3" tvg-name="ES: DAZN 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_DAZN_3.png" group-title="ES",ES: DAZN 3
+https://na-east-edge01.ic4a.top/ES_DAZN_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_DAZN_4" tvg-name="ES: DAZN 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_DAZN_4.png" group-title="ES",ES: DAZN 4
+https://na-east-edge01.ic4a.top/ES_DAZN_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_DAZN_F1" tvg-name="ES: DAZN F1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_DAZN_F1.png" group-title="ES",ES: DAZN F1
+https://na-east-edge01.ic4a.top/ES_DAZN_F1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_DAZN_LALIGA_1" tvg-name="ES: DAZN LALIGA 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_DAZN_LALIGA_1.png" group-title="ES",ES: DAZN LALIGA 1
+https://na-east-edge01.ic4a.top/ES_DAZN_LALIGA_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_DAZN_LALIGA_2" tvg-name="ES: DAZN LALIGA 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_DAZN_LALIGA_2.png" group-title="ES",ES: DAZN LALIGA 2
+https://na-east-edge01.ic4a.top/ES_DAZN_LALIGA_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_EUROSPORT_1" tvg-name="ES: EUROSPORT 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_EUROSPORT_1.png" group-title="ES",ES: EUROSPORT 1
+https://na-east-edge01.ic4a.top/ES_EUROSPORT_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_EUROSPORT_2" tvg-name="ES: EUROSPORT 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_EUROSPORT_2.png" group-title="ES",ES: EUROSPORT 2
+https://na-east-edge01.ic4a.top/ES_EUROSPORT_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_DEPORTES_1" tvg-name="ES: M DEPORTES 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_DEPORTES_1.png" group-title="ES",ES: M DEPORTES 1
+https://na-east-edge01.ic4a.top/ES_M_DEPORTES_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_DEPORTES_2" tvg-name="ES: M DEPORTES 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_DEPORTES_2.png" group-title="ES",ES: M DEPORTES 2
+https://na-east-edge01.ic4a.top/ES_M_DEPORTES_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_DEPORTES_3" tvg-name="ES: M DEPORTES 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_DEPORTES_3.png" group-title="ES",ES: M DEPORTES 3
+https://na-east-edge01.ic4a.top/ES_M_DEPORTES_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_DEPORTES_4" tvg-name="ES: M DEPORTES 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_DEPORTES_4.png" group-title="ES",ES: M DEPORTES 4
+https://na-east-edge01.ic4a.top/ES_M_DEPORTES_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_DEPORTES_5" tvg-name="ES: M DEPORTES 5" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_DEPORTES_5.png" group-title="ES",ES: M DEPORTES 5
+https://na-east-edge01.ic4a.top/ES_M_DEPORTES_5/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_GOLF" tvg-name="ES: M GOLF" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_GOLF.png" group-title="ES",ES: M GOLF
+https://na-east-edge01.ic4a.top/ES_M_GOLF/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_LALIGA_1" tvg-name="ES: M LALIGA 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_LALIGA_1.png" group-title="ES",ES: M LALIGA 1
+https://na-east-edge01.ic4a.top/ES_M_LALIGA_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_LALIGA_2" tvg-name="ES: M LALIGA 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_LALIGA_2.png" group-title="ES",ES: M LALIGA 2
+https://na-east-edge01.ic4a.top/ES_M_LALIGA_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_LALIGA_3" tvg-name="ES: M LALIGA 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_LALIGA_3.png" group-title="ES",ES: M LALIGA 3
+https://na-east-edge01.ic4a.top/ES_M_LALIGA_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_LALIGA_4" tvg-name="ES: M LALIGA 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_LALIGA_4.png" group-title="ES",ES: M LALIGA 4
+https://na-east-edge01.ic4a.top/ES_M_LALIGA_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_LALIGA_5" tvg-name="ES: M LALIGA 5" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_LALIGA_5.png" group-title="ES",ES: M LALIGA 5
+https://na-east-edge01.ic4a.top/ES_M_LALIGA_5/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_LIGA_DE_CAMPEONES_1" tvg-name="ES: M LIGA DE CAMPEONES 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_LIGA_DE_CAMPEONES_1.png" group-title="ES",ES: M LIGA DE CAMPEONES 1
+https://na-east-edge01.ic4a.top/ES_M_LIGA_DE_CAMPEONES_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_LIGA_DE_CAMPEONES_2" tvg-name="ES: M LIGA DE CAMPEONES 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_LIGA_DE_CAMPEONES_2.png" group-title="ES",ES: M LIGA DE CAMPEONES 2
+https://na-east-edge01.ic4a.top/ES_M_LIGA_DE_CAMPEONES_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_LIGA_DE_CAMPEONES_3" tvg-name="ES: M LIGA DE CAMPEONES 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_LIGA_DE_CAMPEONES_3.png" group-title="ES",ES: M LIGA DE CAMPEONES 3
+https://na-east-edge01.ic4a.top/ES_M_LIGA_DE_CAMPEONES_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_LIGA_DE_CAMPEONES_4" tvg-name="ES: M LIGA DE CAMPEONES 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_LIGA_DE_CAMPEONES_4.png" group-title="ES",ES: M LIGA DE CAMPEONES 4
+https://na-east-edge01.ic4a.top/ES_M_LIGA_DE_CAMPEONES_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_LIGA_DE_CAMPEONES_5" tvg-name="ES: M LIGA DE CAMPEONES 5" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_LIGA_DE_CAMPEONES_5.png" group-title="ES",ES: M LIGA DE CAMPEONES 5
+https://na-east-edge01.ic4a.top/ES_M_LIGA_DE_CAMPEONES_5/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_LIGA_DE_CAMPEONES_6" tvg-name="ES: M LIGA DE CAMPEONES 6" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_LIGA_DE_CAMPEONES_6.png" group-title="ES",ES: M LIGA DE CAMPEONES 6
+https://na-east-edge01.ic4a.top/ES_M_LIGA_DE_CAMPEONES_6/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_LIGA_DE_CAMPEONES_7" tvg-name="ES: M LIGA DE CAMPEONES 7" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_LIGA_DE_CAMPEONES_7.png" group-title="ES",ES: M LIGA DE CAMPEONES 7
+https://na-east-edge01.ic4a.top/ES_M_LIGA_DE_CAMPEONES_7/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ES_M_LIGA_DE_CAMPEONES_8" tvg-name="ES: M LIGA DE CAMPEONES 8" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/es/ES_M_LIGA_DE_CAMPEONES_8.png" group-title="ES",ES: M LIGA DE CAMPEONES 8
+https://na-east-edge01.ic4a.top/ES_M_LIGA_DE_CAMPEONES_8/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_BEIN_SPORT_1" tvg-name="FR: BEIN SPORT 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_BEIN_SPORT_1.png" group-title="FR",FR: BEIN SPORT 1
+https://na-east-edge01.ic4a.top/FR_BEIN_SPORT_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_BEIN_SPORT_2" tvg-name="FR: BEIN SPORT 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_BEIN_SPORT_2.png" group-title="FR",FR: BEIN SPORT 2
+https://na-east-edge01.ic4a.top/FR_BEIN_SPORT_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_BEIN_SPORT_3" tvg-name="FR: BEIN SPORT 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_BEIN_SPORT_3.png" group-title="FR",FR: BEIN SPORT 3
+https://na-east-edge01.ic4a.top/FR_BEIN_SPORT_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_BEIN_SPORT_MAX_4" tvg-name="FR: BEIN SPORT MAX 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_BEIN_SPORT_MAX_4.png" group-title="FR",FR: BEIN SPORT MAX 4
+https://na-east-edge01.ic4a.top/FR_BEIN_SPORT_MAX_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_BEIN_SPORT_MAX_5" tvg-name="FR: BEIN SPORT MAX 5" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_BEIN_SPORT_MAX_5.png" group-title="FR",FR: BEIN SPORT MAX 5
+https://na-east-edge01.ic4a.top/FR_BEIN_SPORT_MAX_5/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_BEIN_SPORT_MAX_6" tvg-name="FR: BEIN SPORT MAX 6" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_BEIN_SPORT_MAX_6.png" group-title="FR",FR: BEIN SPORT MAX 6
+https://na-east-edge01.ic4a.top/FR_BEIN_SPORT_MAX_6/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_BEIN_SPORT_MAX_7" tvg-name="FR: BEIN SPORT MAX 7" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_BEIN_SPORT_MAX_7.png" group-title="FR",FR: BEIN SPORT MAX 7
+https://na-east-edge01.ic4a.top/FR_BEIN_SPORT_MAX_7/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_BEIN_SPORT_MAX_8" tvg-name="FR: BEIN SPORT MAX 8" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_BEIN_SPORT_MAX_8.png" group-title="FR",FR: BEIN SPORT MAX 8
+https://na-east-edge01.ic4a.top/FR_BEIN_SPORT_MAX_8/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_CANAL_PLUS_FOOT" tvg-name="FR: CANAL PLUS FOOT" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_CANAL_PLUS_FOOT.png" group-title="FR",FR: CANAL PLUS FOOT
+https://na-east-edge01.ic4a.top/FR_CANAL_PLUS_FOOT/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_CANAL_PLUS_MOTOGP" tvg-name="FR: CANAL PLUS MOTOGP" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_CANAL_PLUS_MOTOGP.png" group-title="FR",FR: CANAL PLUS MOTOGP
+https://na-east-edge01.ic4a.top/FR_CANAL_PLUS_MOTOGP/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_CANAL_PLUS_PREMIER_LEAGUE" tvg-name="FR: CANAL PLUS PREMIER LEAGUE" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_CANAL_PLUS_PREMIER_LEAGUE.png" group-title="FR",FR: CANAL PLUS PREMIER LEAGUE
+https://na-east-edge01.ic4a.top/FR_CANAL_PLUS_PREMIER_LEAGUE/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_CANAL_PLUS_SPORT_1" tvg-name="FR: CANAL PLUS SPORT 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_CANAL_PLUS_SPORT_1.png" group-title="FR",FR: CANAL PLUS SPORT 1
+https://na-east-edge01.ic4a.top/FR_CANAL_PLUS_SPORT_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_EUROSPORT_1" tvg-name="FR: EUROSPORT 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_EUROSPORT_1.png" group-title="FR",FR: EUROSPORT 1
+https://na-east-edge01.ic4a.top/FR_EUROSPORT_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_EUROSPORT_2" tvg-name="FR: EUROSPORT 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_EUROSPORT_2.png" group-title="FR",FR: EUROSPORT 2
+https://na-east-edge01.ic4a.top/FR_EUROSPORT_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_RMC_SPORT_1" tvg-name="FR: RMC SPORT 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_RMC_SPORT_1.png" group-title="FR",FR: RMC SPORT 1
+https://na-east-edge01.ic4a.top/FR_RMC_SPORT_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_RMC_SPORT_2" tvg-name="FR: RMC SPORT 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_RMC_SPORT_2.png" group-title="FR",FR: RMC SPORT 2
+https://na-east-edge01.ic4a.top/FR_RMC_SPORT_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_RMC_SPORT_3" tvg-name="FR: RMC SPORT 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_RMC_SPORT_3.png" group-title="FR",FR: RMC SPORT 3
+https://na-east-edge01.ic4a.top/FR_RMC_SPORT_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_RMC_SPORT_4" tvg-name="FR: RMC SPORT 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_RMC_SPORT_4.png" group-title="FR",FR: RMC SPORT 4
+https://na-east-edge01.ic4a.top/FR_RMC_SPORT_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="FR_RMC_SPORT_5" tvg-name="FR: RMC SPORT 5" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/fr/FR_RMC_SPORT_5.png" group-title="FR",FR: RMC SPORT 5
+https://na-east-edge01.ic4a.top/FR_RMC_SPORT_5/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="GR_COSMOTE_SPORT_1" tvg-name="GR: COSMOTE SPORT 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/gr/GR_COSMOTE_SPORT_1.png" group-title="GR",GR: COSMOTE SPORT 1
+https://na-east-edge01.ic4a.top/GR_COSMOTE_SPORT_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="GR_COSMOTE_SPORT_2" tvg-name="GR: COSMOTE SPORT 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/gr/GR_COSMOTE_SPORT_2.png" group-title="GR",GR: COSMOTE SPORT 2
+https://na-east-edge01.ic4a.top/GR_COSMOTE_SPORT_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="GR_COSMOTE_SPORT_3" tvg-name="GR: COSMOTE SPORT 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/gr/GR_COSMOTE_SPORT_3.png" group-title="GR",GR: COSMOTE SPORT 3
+https://na-east-edge01.ic4a.top/GR_COSMOTE_SPORT_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="GR_COSMOTE_SPORT_4" tvg-name="GR: COSMOTE SPORT 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/gr/GR_COSMOTE_SPORT_4.png" group-title="GR",GR: COSMOTE SPORT 4
+https://na-east-edge01.ic4a.top/GR_COSMOTE_SPORT_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="GR_COSMOTE_SPORT_5" tvg-name="GR: COSMOTE SPORT 5" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/gr/GR_COSMOTE_SPORT_5.png" group-title="GR",GR: COSMOTE SPORT 5
+https://na-east-edge01.ic4a.top/GR_COSMOTE_SPORT_5/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="GR_COSMOTE_SPORT_6" tvg-name="GR: COSMOTE SPORT 6" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/gr/GR_COSMOTE_SPORT_6.png" group-title="GR",GR: COSMOTE SPORT 6
+https://na-east-edge01.ic4a.top/GR_COSMOTE_SPORT_6/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="GR_COSMOTE_SPORT_7" tvg-name="GR: COSMOTE SPORT 7" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/gr/GR_COSMOTE_SPORT_7.png" group-title="GR",GR: COSMOTE SPORT 7
+https://na-east-edge01.ic4a.top/GR_COSMOTE_SPORT_7/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="GR_ERT_SPORTS_1" tvg-name="GR: ERT SPORTS 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/gr/GR_ERT_SPORTS_1.png" group-title="GR",GR: ERT SPORTS 1
+https://na-east-edge01.ic4a.top/GR_ERT_SPORTS_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="GR_ERT_SPORTS_2" tvg-name="GR: ERT SPORTS 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/gr/GR_ERT_SPORTS_2.png" group-title="GR",GR: ERT SPORTS 2
+https://na-east-edge01.ic4a.top/GR_ERT_SPORTS_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="GR_NOVA_SPORTS_1" tvg-name="GR: NOVA SPORTS 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/gr/GR_NOVA_SPORTS_1.png" group-title="GR",GR: NOVA SPORTS 1
+https://na-east-edge01.ic4a.top/GR_NOVA_SPORTS_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="GR_NOVA_SPORTS_2" tvg-name="GR: NOVA SPORTS 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/gr/GR_NOVA_SPORTS_2.png" group-title="GR",GR: NOVA SPORTS 2
+https://na-east-edge01.ic4a.top/GR_NOVA_SPORTS_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="GR_NOVA_SPORTS_3" tvg-name="GR: NOVA SPORTS 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/gr/GR_NOVA_SPORTS_3.png" group-title="GR",GR: NOVA SPORTS 3
+https://na-east-edge01.ic4a.top/GR_NOVA_SPORTS_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="GR_NOVA_SPORTS_5" tvg-name="GR: NOVA SPORTS 5" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/gr/GR_NOVA_SPORTS_5.png" group-title="GR",GR: NOVA SPORTS 5
+https://na-east-edge01.ic4a.top/GR_NOVA_SPORTS_5/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="GR_NOVA_SPORTS_PRIME" tvg-name="GR: NOVA SPORTS PRIME" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/gr/GR_NOVA_SPORTS_PRIME.png" group-title="GR",GR: NOVA SPORTS PRIME
+https://na-east-edge01.ic4a.top/GR_NOVA_SPORTS_PRIME/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IN_SONY_TEN_1" tvg-name="IN: SONY TEN 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/in/IN_SONY_TEN_1.png" group-title="IN",IN: SONY TEN 1
+https://na-east-edge01.ic4a.top/IN_SONY_TEN_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IN_SONY_TEN_2" tvg-name="IN: SONY TEN 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/in/IN_SONY_TEN_2.png" group-title="IN",IN: SONY TEN 2
+https://na-east-edge01.ic4a.top/IN_SONY_TEN_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IN_SONY_TEN_3" tvg-name="IN: SONY TEN 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/in/IN_SONY_TEN_3.png" group-title="IN",IN: SONY TEN 3
+https://na-east-edge01.ic4a.top/IN_SONY_TEN_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IN_SONY_TEN_5" tvg-name="IN: SONY TEN 5" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/in/IN_SONY_TEN_5.png" group-title="IN",IN: SONY TEN 5
+https://na-east-edge01.ic4a.top/IN_SONY_TEN_5/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IN_STAR_SPORTS_1" tvg-name="IN: STAR SPORTS 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/in/IN_STAR_SPORTS_1.png" group-title="IN",IN: STAR SPORTS 1
+https://na-east-edge01.ic4a.top/IN_STAR_SPORTS_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IN_STAR_SPORTS_2" tvg-name="IN: STAR SPORTS 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/in/IN_STAR_SPORTS_2.png" group-title="IN",IN: STAR SPORTS 2
+https://na-east-edge01.ic4a.top/IN_STAR_SPORTS_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IN_STAR_SPORTS_3" tvg-name="IN: STAR SPORTS 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/in/IN_STAR_SPORTS_3.png" group-title="IN",IN: STAR SPORTS 3
+https://na-east-edge01.ic4a.top/IN_STAR_SPORTS_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IN_STAR_SPORTS_SELECT_1" tvg-name="IN: STAR SPORTS SELECT 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/in/IN_STAR_SPORTS_SELECT_1.png" group-title="IN",IN: STAR SPORTS SELECT 1
+https://na-east-edge01.ic4a.top/IN_STAR_SPORTS_SELECT_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IN_STAR_SPORTS_SELECT_2" tvg-name="IN: STAR SPORTS SELECT 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/in/IN_STAR_SPORTS_SELECT_2.png" group-title="IN",IN: STAR SPORTS SELECT 2
+https://na-east-edge01.ic4a.top/IN_STAR_SPORTS_SELECT_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_DAZN_1" tvg-name="IT: DAZN 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_DAZN_1.png" group-title="IT",IT: DAZN 1
+https://na-east-edge01.ic4a.top/IT_DAZN_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_DAZN_2" tvg-name="IT: DAZN 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_DAZN_2.png" group-title="IT",IT: DAZN 2
+https://na-east-edge01.ic4a.top/IT_DAZN_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_DAZN_3" tvg-name="IT: DAZN 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_DAZN_3.png" group-title="IT",IT: DAZN 3
+https://na-east-edge01.ic4a.top/IT_DAZN_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_DAZN_4" tvg-name="IT: DAZN 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_DAZN_4.png" group-title="IT",IT: DAZN 4
+https://na-east-edge01.ic4a.top/IT_DAZN_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_EUROSPORT_1" tvg-name="IT: EUROSPORT 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_EUROSPORT_1.png" group-title="IT",IT: EUROSPORT 1
+https://na-east-edge01.ic4a.top/IT_EUROSPORT_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_EUROSPORT_2" tvg-name="IT: EUROSPORT 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_EUROSPORT_2.png" group-title="IT",IT: EUROSPORT 2
+https://na-east-edge01.ic4a.top/IT_EUROSPORT_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_SKY_CALCIO_1" tvg-name="IT: SKY CALCIO 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_SKY_CALCIO_1.png" group-title="IT",IT: SKY CALCIO 1
+https://na-east-edge01.ic4a.top/IT_SKY_CALCIO_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_SKY_CALCIO_2" tvg-name="IT: SKY CALCIO 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_SKY_CALCIO_2.png" group-title="IT",IT: SKY CALCIO 2
+https://na-east-edge01.ic4a.top/IT_SKY_CALCIO_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_SKY_CALCIO_3" tvg-name="IT: SKY CALCIO 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_SKY_CALCIO_3.png" group-title="IT",IT: SKY CALCIO 3
+https://na-east-edge01.ic4a.top/IT_SKY_CALCIO_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_SKY_CALCIO_4" tvg-name="IT: SKY CALCIO 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_SKY_CALCIO_4.png" group-title="IT",IT: SKY CALCIO 4
+https://na-east-edge01.ic4a.top/IT_SKY_CALCIO_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_SKY_CALCIO_5" tvg-name="IT: SKY CALCIO 5" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_SKY_CALCIO_5.png" group-title="IT",IT: SKY CALCIO 5
+https://na-east-edge01.ic4a.top/IT_SKY_CALCIO_5/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_SKY_SPORT_24" tvg-name="IT: SKY SPORT 24" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_SKY_SPORT_24.png" group-title="IT",IT: SKY SPORT 24
+https://na-east-edge01.ic4a.top/IT_SKY_SPORT_24/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_SKY_SPORT_251" tvg-name="IT: SKY SPORT 251" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_SKY_SPORT_251.png" group-title="IT",IT: SKY SPORT 251
+https://na-east-edge01.ic4a.top/IT_SKY_SPORT_251/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_SKY_SPORT_ARENA" tvg-name="IT: SKY SPORT ARENA" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_SKY_SPORT_ARENA.png" group-title="IT",IT: SKY SPORT ARENA
+https://na-east-edge01.ic4a.top/IT_SKY_SPORT_ARENA/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_SKY_SPORT_F1" tvg-name="IT: SKY SPORT F1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_SKY_SPORT_F1.png" group-title="IT",IT: SKY SPORT F1
+https://na-east-edge01.ic4a.top/IT_SKY_SPORT_F1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_SKY_SPORT_FOOTBALL" tvg-name="IT: SKY SPORT FOOTBALL" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_SKY_SPORT_FOOTBALL.png" group-title="IT",IT: SKY SPORT FOOTBALL
+https://na-east-edge01.ic4a.top/IT_SKY_SPORT_FOOTBALL/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_SKY_SPORT_MOTOGP" tvg-name="IT: SKY SPORT MOTOGP" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_SKY_SPORT_MOTOGP.png" group-title="IT",IT: SKY SPORT MOTOGP
+https://na-east-edge01.ic4a.top/IT_SKY_SPORT_MOTOGP/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_SKY_SPORT_NBA" tvg-name="IT: SKY SPORT NBA" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_SKY_SPORT_NBA.png" group-title="IT",IT: SKY SPORT NBA
+https://na-east-edge01.ic4a.top/IT_SKY_SPORT_NBA/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="IT_SKY_SPORT_UNO" tvg-name="IT: SKY SPORT UNO" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/it/IT_SKY_SPORT_UNO.png" group-title="IT",IT: SKY SPORT UNO
+https://na-east-edge01.ic4a.top/IT_SKY_SPORT_UNO/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="MX_ESPN" tvg-name="MX: ESPN" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/mx/MX_ESPN.png" group-title="MX",MX: ESPN
+https://na-east-edge01.ic4a.top/MX_ESPN/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="MX_ESPN_2" tvg-name="MX: ESPN 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/mx/MX_ESPN_2.png" group-title="MX",MX: ESPN 2
+https://na-east-edge01.ic4a.top/MX_ESPN_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="MX_ESPN_3" tvg-name="MX: ESPN 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/mx/MX_ESPN_3.png" group-title="MX",MX: ESPN 3
+https://na-east-edge01.ic4a.top/MX_ESPN_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="MX_FOX_SPORTS_1" tvg-name="MX: FOX SPORTS 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/mx/MX_FOX_SPORTS_1.png" group-title="MX",MX: FOX SPORTS 1
+https://na-east-edge01.ic4a.top/MX_FOX_SPORTS_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="MX_FOX_SPORTS_2" tvg-name="MX: FOX SPORTS 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/mx/MX_FOX_SPORTS_2.png" group-title="MX",MX: FOX SPORTS 2
+https://na-east-edge01.ic4a.top/MX_FOX_SPORTS_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="MX_FOX_SPORTS_3" tvg-name="MX: FOX SPORTS 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/mx/MX_FOX_SPORTS_3.png" group-title="MX",MX: FOX SPORTS 3
+https://na-east-edge01.ic4a.top/MX_FOX_SPORTS_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NL_ESPN_1" tvg-name="NL: ESPN 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nl/NL_ESPN_1.png" group-title="NL",NL: ESPN 1
+https://na-east-edge01.ic4a.top/NL_ESPN_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NL_ESPN_2" tvg-name="NL: ESPN 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nl/NL_ESPN_2.png" group-title="NL",NL: ESPN 2
+https://na-east-edge01.ic4a.top/NL_ESPN_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NL_ESPN_3" tvg-name="NL: ESPN 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nl/NL_ESPN_3.png" group-title="NL",NL: ESPN 3
+https://na-east-edge01.ic4a.top/NL_ESPN_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NL_ESPN_4" tvg-name="NL: ESPN 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nl/NL_ESPN_4.png" group-title="NL",NL: ESPN 4
+https://na-east-edge01.ic4a.top/NL_ESPN_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NL_EUROSPORT_1" tvg-name="NL: EUROSPORT 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nl/NL_EUROSPORT_1.png" group-title="NL",NL: EUROSPORT 1
+https://na-east-edge01.ic4a.top/NL_EUROSPORT_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NL_EUROSPORT_2" tvg-name="NL: EUROSPORT 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nl/NL_EUROSPORT_2.png" group-title="NL",NL: EUROSPORT 2
+https://na-east-edge01.ic4a.top/NL_EUROSPORT_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NL_EXTREME_SPORTS" tvg-name="NL: EXTREME SPORTS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nl/NL_EXTREME_SPORTS.png" group-title="NL",NL: EXTREME SPORTS
+https://na-east-edge01.ic4a.top/NL_EXTREME_SPORTS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NL_ZIGGO_SPORT_EXTRA_1" tvg-name="NL: ZIGGO SPORT EXTRA 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nl/NL_ZIGGO_SPORT_EXTRA_1.png" group-title="NL",NL: ZIGGO SPORT EXTRA 1
+https://na-east-edge01.ic4a.top/NL_ZIGGO_SPORT_EXTRA_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NL_ZIGGO_SPORT_EXTRA_2" tvg-name="NL: ZIGGO SPORT EXTRA 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nl/NL_ZIGGO_SPORT_EXTRA_2.png" group-title="NL",NL: ZIGGO SPORT EXTRA 2
+https://na-east-edge01.ic4a.top/NL_ZIGGO_SPORT_EXTRA_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NL_ZIGGO_SPORT_GOLF" tvg-name="NL: ZIGGO SPORT GOLF" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nl/NL_ZIGGO_SPORT_GOLF.png" group-title="NL",NL: ZIGGO SPORT GOLF
+https://na-east-edge01.ic4a.top/NL_ZIGGO_SPORT_GOLF/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NL_ZIGGO_SPORT_RACING" tvg-name="NL: ZIGGO SPORT RACING" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nl/NL_ZIGGO_SPORT_RACING.png" group-title="NL",NL: ZIGGO SPORT RACING
+https://na-east-edge01.ic4a.top/NL_ZIGGO_SPORT_RACING/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NL_ZIGGO_SPORT_SELECT" tvg-name="NL: ZIGGO SPORT SELECT" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nl/NL_ZIGGO_SPORT_SELECT.png" group-title="NL",NL: ZIGGO SPORT SELECT
+https://na-east-edge01.ic4a.top/NL_ZIGGO_SPORT_SELECT/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NL_ZIGGO_SPORT_VOETBAL" tvg-name="NL: ZIGGO SPORT VOETBAL" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nl/NL_ZIGGO_SPORT_VOETBAL.png" group-title="NL",NL: ZIGGO SPORT VOETBAL
+https://na-east-edge01.ic4a.top/NL_ZIGGO_SPORT_VOETBAL/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NZ_SKY_SPORT_1" tvg-name="NZ: SKY SPORT 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nz/NZ_SKY_SPORT_1.png" group-title="NZ",NZ: SKY SPORT 1
+https://na-east-edge01.ic4a.top/NZ_SKY_SPORT_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NZ_SKY_SPORT_2" tvg-name="NZ: SKY SPORT 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nz/NZ_SKY_SPORT_2.png" group-title="NZ",NZ: SKY SPORT 2
+https://na-east-edge01.ic4a.top/NZ_SKY_SPORT_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NZ_SKY_SPORT_3" tvg-name="NZ: SKY SPORT 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nz/NZ_SKY_SPORT_3.png" group-title="NZ",NZ: SKY SPORT 3
+https://na-east-edge01.ic4a.top/NZ_SKY_SPORT_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NZ_SKY_SPORT_4" tvg-name="NZ: SKY SPORT 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nz/NZ_SKY_SPORT_4.png" group-title="NZ",NZ: SKY SPORT 4
+https://na-east-edge01.ic4a.top/NZ_SKY_SPORT_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NZ_SKY_SPORT_5" tvg-name="NZ: SKY SPORT 5" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nz/NZ_SKY_SPORT_5.png" group-title="NZ",NZ: SKY SPORT 5
+https://na-east-edge01.ic4a.top/NZ_SKY_SPORT_5/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NZ_SKY_SPORT_6" tvg-name="NZ: SKY SPORT 6" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nz/NZ_SKY_SPORT_6.png" group-title="NZ",NZ: SKY SPORT 6
+https://na-east-edge01.ic4a.top/NZ_SKY_SPORT_6/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NZ_SKY_SPORT_7" tvg-name="NZ: SKY SPORT 7" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nz/NZ_SKY_SPORT_7.png" group-title="NZ",NZ: SKY SPORT 7
+https://na-east-edge01.ic4a.top/NZ_SKY_SPORT_7/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NZ_SKY_SPORT_8" tvg-name="NZ: SKY SPORT 8" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nz/NZ_SKY_SPORT_8.png" group-title="NZ",NZ: SKY SPORT 8
+https://na-east-edge01.ic4a.top/NZ_SKY_SPORT_8/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NZ_SKY_SPORT_9" tvg-name="NZ: SKY SPORT 9" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nz/NZ_SKY_SPORT_9.png" group-title="NZ",NZ: SKY SPORT 9
+https://na-east-edge01.ic4a.top/NZ_SKY_SPORT_9/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="NZ_SKY_SPORT_SELECT" tvg-name="NZ: SKY SPORT SELECT" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/nz/NZ_SKY_SPORT_SELECT.png" group-title="NZ",NZ: SKY SPORT SELECT
+https://na-east-edge01.ic4a.top/NZ_SKY_SPORT_SELECT/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_BTV" tvg-name="PT: BTV" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_BTV.png" group-title="PT",PT: BTV
+https://na-east-edge01.ic4a.top/PT_BTV/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_DAZN_1" tvg-name="PT: DAZN 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_DAZN_1.png" group-title="PT",PT: DAZN 1
+https://na-east-edge01.ic4a.top/PT_DAZN_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_DAZN_2" tvg-name="PT: DAZN 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_DAZN_2.png" group-title="PT",PT: DAZN 2
+https://na-east-edge01.ic4a.top/PT_DAZN_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_DAZN_3" tvg-name="PT: DAZN 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_DAZN_3.png" group-title="PT",PT: DAZN 3
+https://na-east-edge01.ic4a.top/PT_DAZN_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_DAZN_4" tvg-name="PT: DAZN 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_DAZN_4.png" group-title="PT",PT: DAZN 4
+https://na-east-edge01.ic4a.top/PT_DAZN_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_DAZN_5" tvg-name="PT: DAZN 5" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_DAZN_5.png" group-title="PT",PT: DAZN 5
+https://na-east-edge01.ic4a.top/PT_DAZN_5/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_DAZN_6" tvg-name="PT: DAZN 6" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_DAZN_6.png" group-title="PT",PT: DAZN 6
+https://na-east-edge01.ic4a.top/PT_DAZN_6/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_DAZN_F1" tvg-name="PT: DAZN F1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_DAZN_F1.png" group-title="PT",PT: DAZN F1
+https://na-east-edge01.ic4a.top/PT_DAZN_F1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_EUROSPORT_1" tvg-name="PT: EUROSPORT 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_EUROSPORT_1.png" group-title="PT",PT: EUROSPORT 1
+https://na-east-edge01.ic4a.top/PT_EUROSPORT_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_EUROSPORT_2" tvg-name="PT: EUROSPORT 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_EUROSPORT_2.png" group-title="PT",PT: EUROSPORT 2
+https://na-east-edge01.ic4a.top/PT_EUROSPORT_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_SPORT_TV_1" tvg-name="PT: SPORT TV 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_SPORT_TV_1.png" group-title="PT",PT: SPORT TV 1
+https://na-east-edge01.ic4a.top/PT_SPORT_TV_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_SPORT_TV_2" tvg-name="PT: SPORT TV 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_SPORT_TV_2.png" group-title="PT",PT: SPORT TV 2
+https://na-east-edge01.ic4a.top/PT_SPORT_TV_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_SPORT_TV_3" tvg-name="PT: SPORT TV 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_SPORT_TV_3.png" group-title="PT",PT: SPORT TV 3
+https://na-east-edge01.ic4a.top/PT_SPORT_TV_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_SPORT_TV_4" tvg-name="PT: SPORT TV 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_SPORT_TV_4.png" group-title="PT",PT: SPORT TV 4
+https://na-east-edge01.ic4a.top/PT_SPORT_TV_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_SPORT_TV_5" tvg-name="PT: SPORT TV 5" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_SPORT_TV_5.png" group-title="PT",PT: SPORT TV 5
+https://na-east-edge01.ic4a.top/PT_SPORT_TV_5/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_SPORT_TV_6" tvg-name="PT: SPORT TV 6" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_SPORT_TV_6.png" group-title="PT",PT: SPORT TV 6
+https://na-east-edge01.ic4a.top/PT_SPORT_TV_6/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="PT_SPORT_TV_7" tvg-name="PT: SPORT TV 7" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/pt/PT_SPORT_TV_7.png" group-title="PT",PT: SPORT TV 7
+https://na-east-edge01.ic4a.top/PT_SPORT_TV_7/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_DAZN_1" tvg-name="UK: DAZN 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_DAZN_1.png" group-title="UK",UK: DAZN 1
+https://na-east-edge01.ic4a.top/UK_DAZN_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_DAZN_2" tvg-name="UK: DAZN 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_DAZN_2.png" group-title="UK",UK: DAZN 2
+https://na-east-edge01.ic4a.top/UK_DAZN_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_EUROSPORT_1" tvg-name="UK: EUROSPORT 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_EUROSPORT_1.png" group-title="UK",UK: EUROSPORT 1
+https://na-east-edge01.ic4a.top/UK_EUROSPORT_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_EUROSPORT_2" tvg-name="UK: EUROSPORT 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_EUROSPORT_2.png" group-title="UK",UK: EUROSPORT 2
+https://na-east-edge01.ic4a.top/UK_EUROSPORT_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_MUTV" tvg-name="UK: MUTV" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_MUTV.png" group-title="UK",UK: MUTV
+https://na-east-edge01.ic4a.top/UK_MUTV/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_PREMIER_SPORTS_1" tvg-name="UK: PREMIER SPORTS 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_PREMIER_SPORTS_1.png" group-title="UK",UK: PREMIER SPORTS 1
+https://na-east-edge01.ic4a.top/UK_PREMIER_SPORTS_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_PREMIER_SPORTS_2" tvg-name="UK: PREMIER SPORTS 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_PREMIER_SPORTS_2.png" group-title="UK",UK: PREMIER SPORTS 2
+https://na-east-edge01.ic4a.top/UK_PREMIER_SPORTS_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_SKY_SPORTS_ACTION" tvg-name="UK: SKY SPORTS ACTION" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_SKY_SPORTS_ACTION.png" group-title="UK",UK: SKY SPORTS ACTION
+https://na-east-edge01.ic4a.top/UK_SKY_SPORTS_ACTION/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_SKY_SPORTS_CRICKET" tvg-name="UK: SKY SPORTS CRICKET" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_SKY_SPORTS_CRICKET.png" group-title="UK",UK: SKY SPORTS CRICKET
+https://na-east-edge01.ic4a.top/UK_SKY_SPORTS_CRICKET/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_SKY_SPORTS_F1" tvg-name="UK: SKY SPORTS F1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_SKY_SPORTS_F1.png" group-title="UK",UK: SKY SPORTS F1
+https://na-east-edge01.ic4a.top/UK_SKY_SPORTS_F1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_SKY_SPORTS_FOOTBALL" tvg-name="UK: SKY SPORTS FOOTBALL" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_SKY_SPORTS_FOOTBALL.png" group-title="UK",UK: SKY SPORTS FOOTBALL
+https://na-east-edge01.ic4a.top/UK_SKY_SPORTS_FOOTBALL/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_SKY_SPORTS_GOLF" tvg-name="UK: SKY SPORTS GOLF" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_SKY_SPORTS_GOLF.png" group-title="UK",UK: SKY SPORTS GOLF
+https://na-east-edge01.ic4a.top/UK_SKY_SPORTS_GOLF/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_SKY_SPORTS_MAIN_EVENT" tvg-name="UK: SKY SPORTS MAIN EVENT" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_SKY_SPORTS_MAIN_EVENT.png" group-title="UK",UK: SKY SPORTS MAIN EVENT
+https://na-east-edge01.ic4a.top/UK_SKY_SPORTS_MAIN_EVENT/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_SKY_SPORTS_MIX" tvg-name="UK: SKY SPORTS MIX" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_SKY_SPORTS_MIX.png" group-title="UK",UK: SKY SPORTS MIX
+https://na-east-edge01.ic4a.top/UK_SKY_SPORTS_MIX/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_SKY_SPORTS_NEWS" tvg-name="UK: SKY SPORTS NEWS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_SKY_SPORTS_NEWS.png" group-title="UK",UK: SKY SPORTS NEWS
+https://na-east-edge01.ic4a.top/UK_SKY_SPORTS_NEWS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_SKY_SPORTS_NFL" tvg-name="UK: SKY SPORTS NFL" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_SKY_SPORTS_NFL.png" group-title="UK",UK: SKY SPORTS NFL
+https://na-east-edge01.ic4a.top/UK_SKY_SPORTS_NFL/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_SKY_SPORTS_PREMIER_LEAGUE" tvg-name="UK: SKY SPORTS PREMIER LEAGUE" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_SKY_SPORTS_PREMIER_LEAGUE.png" group-title="UK",UK: SKY SPORTS PREMIER LEAGUE
+https://na-east-edge01.ic4a.top/UK_SKY_SPORTS_PREMIER_LEAGUE/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_SKY_SPORTS_RACING" tvg-name="UK: SKY SPORTS RACING" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_SKY_SPORTS_RACING.png" group-title="UK",UK: SKY SPORTS RACING
+https://na-east-edge01.ic4a.top/UK_SKY_SPORTS_RACING/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_SKY_SPORTS_TENNIS" tvg-name="UK: SKY SPORTS TENNIS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_SKY_SPORTS_TENNIS.png" group-title="UK",UK: SKY SPORTS TENNIS
+https://na-east-edge01.ic4a.top/UK_SKY_SPORTS_TENNIS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_TNT_SPORTS_1" tvg-name="UK: TNT SPORTS 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_TNT_SPORTS_1.png" group-title="UK",UK: TNT SPORTS 1
+https://na-east-edge01.ic4a.top/UK_TNT_SPORTS_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_TNT_SPORTS_2" tvg-name="UK: TNT SPORTS 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_TNT_SPORTS_2.png" group-title="UK",UK: TNT SPORTS 2
+https://na-east-edge01.ic4a.top/UK_TNT_SPORTS_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_TNT_SPORTS_3" tvg-name="UK: TNT SPORTS 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_TNT_SPORTS_3.png" group-title="UK",UK: TNT SPORTS 3
+https://na-east-edge01.ic4a.top/UK_TNT_SPORTS_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="UK_TNT_SPORTS_4" tvg-name="UK: TNT SPORTS 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/uk/UK_TNT_SPORTS_4.png" group-title="UK",UK: TNT SPORTS 4
+https://na-east-edge01.ic4a.top/UK_TNT_SPORTS_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_ACC_NETWORK" tvg-name="US: ACC NETWORK" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_ACC_NETWORK.png" group-title="US",US: ACC NETWORK
+https://na-east-edge01.ic4a.top/US_ACC_NETWORK/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_ALTITUDE_SPORTS" tvg-name="US: ALTITUDE SPORTS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_ALTITUDE_SPORTS.png" group-title="US",US: ALTITUDE SPORTS
+https://na-east-edge01.ic4a.top/US_ALTITUDE_SPORTS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_BEIN_SPORTS_1" tvg-name="US: BEIN SPORTS 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_BEIN_SPORTS_1.png" group-title="US",US: BEIN SPORTS 1
+https://na-east-edge01.ic4a.top/US_BEIN_SPORTS_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_BEIN_SPORTS_2" tvg-name="US: BEIN SPORTS 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_BEIN_SPORTS_2.png" group-title="US",US: BEIN SPORTS 2
+https://na-east-edge01.ic4a.top/US_BEIN_SPORTS_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_BEIN_SPORTS_4" tvg-name="US: BEIN SPORTS 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_BEIN_SPORTS_4.png" group-title="US",US: BEIN SPORTS 4
+https://na-east-edge01.ic4a.top/US_BEIN_SPORTS_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_BEIN_SPORTS_5" tvg-name="US: BEIN SPORTS 5" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_BEIN_SPORTS_5.png" group-title="US",US: BEIN SPORTS 5
+https://na-east-edge01.ic4a.top/US_BEIN_SPORTS_5/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_BEIN_SPORTS_6" tvg-name="US: BEIN SPORTS 6" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_BEIN_SPORTS_6.png" group-title="US",US: BEIN SPORTS 6
+https://na-east-edge01.ic4a.top/US_BEIN_SPORTS_6/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_BEIN_SPORTS_7" tvg-name="US: BEIN SPORTS 7" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_BEIN_SPORTS_7.png" group-title="US",US: BEIN SPORTS 7
+https://na-east-edge01.ic4a.top/US_BEIN_SPORTS_7/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_BIG_10_NETWORK" tvg-name="US: BIG 10 NETWORK" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_BIG_10_NETWORK.png" group-title="US",US: BIG 10 NETWORK
+https://na-east-edge01.ic4a.top/US_BIG_10_NETWORK/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_CBS_SPORTS_NETWORK" tvg-name="US: CBS SPORTS NETWORK" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_CBS_SPORTS_NETWORK.png" group-title="US",US: CBS SPORTS NETWORK
+https://na-east-edge01.ic4a.top/US_CBS_SPORTS_NETWORK/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_CHSN" tvg-name="US: CHSN" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_CHSN.png" group-title="US",US: CHSN
+https://na-east-edge01.ic4a.top/US_CHSN/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_ESPN" tvg-name="US: ESPN" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_ESPN.png" group-title="US",US: ESPN
+https://na-east-edge01.ic4a.top/US_ESPN/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_ESPN_2" tvg-name="US: ESPN 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_ESPN_2.png" group-title="US",US: ESPN 2
+https://na-east-edge01.ic4a.top/US_ESPN_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_ESPN_DEPORTES" tvg-name="US: ESPN DEPORTES" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_ESPN_DEPORTES.png" group-title="US",US: ESPN DEPORTES
+https://na-east-edge01.ic4a.top/US_ESPN_DEPORTES/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_ESPN_NEWS" tvg-name="US: ESPN NEWS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_ESPN_NEWS.png" group-title="US",US: ESPN NEWS
+https://na-east-edge01.ic4a.top/US_ESPN_NEWS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FANDUEL_SPORTS_DETROIT" tvg-name="US: FANDUEL SPORTS DETROIT" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FANDUEL_SPORTS_DETROIT.png" group-title="US",US: FANDUEL SPORTS DETROIT
+https://na-east-edge01.ic4a.top/US_FANDUEL_SPORTS_DETROIT/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FANDUEL_SPORTS_FLORIDA" tvg-name="US: FANDUEL SPORTS FLORIDA" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FANDUEL_SPORTS_FLORIDA.png" group-title="US",US: FANDUEL SPORTS FLORIDA
+https://na-east-edge01.ic4a.top/US_FANDUEL_SPORTS_FLORIDA/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FANDUEL_SPORTS_GREAT_LAKES" tvg-name="US: FANDUEL SPORTS GREAT LAKES" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FANDUEL_SPORTS_GREAT_LAKES.png" group-title="US",US: FANDUEL SPORTS GREAT LAKES
+https://na-east-edge01.ic4a.top/US_FANDUEL_SPORTS_GREAT_LAKES/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FANDUEL_SPORTS_INDIANA" tvg-name="US: FANDUEL SPORTS INDIANA" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FANDUEL_SPORTS_INDIANA.png" group-title="US",US: FANDUEL SPORTS INDIANA
+https://na-east-edge01.ic4a.top/US_FANDUEL_SPORTS_INDIANA/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FANDUEL_SPORTS_KANSAS_CITY" tvg-name="US: FANDUEL SPORTS KANSAS CITY" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FANDUEL_SPORTS_KANSAS_CITY.png" group-title="US",US: FANDUEL SPORTS KANSAS CITY
+https://na-east-edge01.ic4a.top/US_FANDUEL_SPORTS_KANSAS_CITY/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FANDUEL_SPORTS_MIDWEST" tvg-name="US: FANDUEL SPORTS MIDWEST" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FANDUEL_SPORTS_MIDWEST.png" group-title="US",US: FANDUEL SPORTS MIDWEST
+https://na-east-edge01.ic4a.top/US_FANDUEL_SPORTS_MIDWEST/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FANDUEL_SPORTS_NEW_ORLEANS" tvg-name="US: FANDUEL SPORTS NEW ORLEANS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FANDUEL_SPORTS_NEW_ORLEANS.png" group-title="US",US: FANDUEL SPORTS NEW ORLEANS
+https://na-east-edge01.ic4a.top/US_FANDUEL_SPORTS_NEW_ORLEANS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FANDUEL_SPORTS_NORTH" tvg-name="US: FANDUEL SPORTS NORTH" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FANDUEL_SPORTS_NORTH.png" group-title="US",US: FANDUEL SPORTS NORTH
+https://na-east-edge01.ic4a.top/US_FANDUEL_SPORTS_NORTH/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FANDUEL_SPORTS_NORTH_PLUS" tvg-name="US: FANDUEL SPORTS NORTH PLUS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FANDUEL_SPORTS_NORTH_PLUS.png" group-title="US",US: FANDUEL SPORTS NORTH PLUS
+https://na-east-edge01.ic4a.top/US_FANDUEL_SPORTS_NORTH_PLUS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FANDUEL_SPORTS_OHIO" tvg-name="US: FANDUEL SPORTS OHIO" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FANDUEL_SPORTS_OHIO.png" group-title="US",US: FANDUEL SPORTS OHIO
+https://na-east-edge01.ic4a.top/US_FANDUEL_SPORTS_OHIO/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FANDUEL_SPORTS_OKLAHOMA" tvg-name="US: FANDUEL SPORTS OKLAHOMA" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FANDUEL_SPORTS_OKLAHOMA.png" group-title="US",US: FANDUEL SPORTS OKLAHOMA
+https://na-east-edge01.ic4a.top/US_FANDUEL_SPORTS_OKLAHOMA/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FANDUEL_SPORTS_SAN_DIEGO" tvg-name="US: FANDUEL SPORTS SAN DIEGO" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FANDUEL_SPORTS_SAN_DIEGO.png" group-title="US",US: FANDUEL SPORTS SAN DIEGO
+https://na-east-edge01.ic4a.top/US_FANDUEL_SPORTS_SAN_DIEGO/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FANDUEL_SPORTS_SOUTH" tvg-name="US: FANDUEL SPORTS SOUTH" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FANDUEL_SPORTS_SOUTH.png" group-title="US",US: FANDUEL SPORTS SOUTH
+https://na-east-edge01.ic4a.top/US_FANDUEL_SPORTS_SOUTH/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FANDUEL_SPORTS_SOUTHEAST" tvg-name="US: FANDUEL SPORTS SOUTHEAST" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FANDUEL_SPORTS_SOUTHEAST.png" group-title="US",US: FANDUEL SPORTS SOUTHEAST
+https://na-east-edge01.ic4a.top/US_FANDUEL_SPORTS_SOUTHEAST/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FANDUEL_SPORTS_SOUTHWEST" tvg-name="US: FANDUEL SPORTS SOUTHWEST" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FANDUEL_SPORTS_SOUTHWEST.png" group-title="US",US: FANDUEL SPORTS SOUTHWEST
+https://na-east-edge01.ic4a.top/US_FANDUEL_SPORTS_SOUTHWEST/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FANDUEL_SPORTS_SUN" tvg-name="US: FANDUEL SPORTS SUN" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FANDUEL_SPORTS_SUN.png" group-title="US",US: FANDUEL SPORTS SUN
+https://na-east-edge01.ic4a.top/US_FANDUEL_SPORTS_SUN/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FOX_DEPORTES" tvg-name="US: FOX DEPORTES" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FOX_DEPORTES.png" group-title="US",US: FOX DEPORTES
+https://na-east-edge01.ic4a.top/US_FOX_DEPORTES/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FOX_SOCCER_PLUS" tvg-name="US: FOX SOCCER PLUS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FOX_SOCCER_PLUS.png" group-title="US",US: FOX SOCCER PLUS
+https://na-east-edge01.ic4a.top/US_FOX_SOCCER_PLUS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FOX_SPORTS_1" tvg-name="US: FOX SPORTS 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FOX_SPORTS_1.png" group-title="US",US: FOX SPORTS 1
+https://na-east-edge01.ic4a.top/US_FOX_SPORTS_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FOX_SPORTS_2" tvg-name="US: FOX SPORTS 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FOX_SPORTS_2.png" group-title="US",US: FOX SPORTS 2
+https://na-east-edge01.ic4a.top/US_FOX_SPORTS_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_FUBO_SPORTS_NETWORK" tvg-name="US: FUBO SPORTS NETWORK" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_FUBO_SPORTS_NETWORK.png" group-title="US",US: FUBO SPORTS NETWORK
+https://na-east-edge01.ic4a.top/US_FUBO_SPORTS_NETWORK/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_GOLF_CHANNEL" tvg-name="US: GOLF CHANNEL" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_GOLF_CHANNEL.png" group-title="US",US: GOLF CHANNEL
+https://na-east-edge01.ic4a.top/US_GOLF_CHANNEL/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_MARQUEE_SPORTS_NETWORK" tvg-name="US: MARQUEE SPORTS NETWORK" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_MARQUEE_SPORTS_NETWORK.png" group-title="US",US: MARQUEE SPORTS NETWORK
+https://na-east-edge01.ic4a.top/US_MARQUEE_SPORTS_NETWORK/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_MLB_NETWORK" tvg-name="US: MLB NETWORK" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_MLB_NETWORK.png" group-title="US",US: MLB NETWORK
+https://na-east-edge01.ic4a.top/US_MLB_NETWORK/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_MSG" tvg-name="US: MSG" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_MSG.png" group-title="US",US: MSG
+https://na-east-edge01.ic4a.top/US_MSG/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_MSG_2" tvg-name="US: MSG 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_MSG_2.png" group-title="US",US: MSG 2
+https://na-east-edge01.ic4a.top/US_MSG_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_MSGSN" tvg-name="US: MSGSN" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_MSGSN.png" group-title="US",US: MSGSN
+https://na-east-edge01.ic4a.top/US_MSGSN/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_NBA_TV" tvg-name="US: NBA TV" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_NBA_TV.png" group-title="US",US: NBA TV
+https://na-east-edge01.ic4a.top/US_NBA_TV/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_NBC_SPORTS_BOSTON" tvg-name="US: NBC SPORTS BOSTON" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_NBC_SPORTS_BOSTON.png" group-title="US",US: NBC SPORTS BOSTON
+https://na-east-edge01.ic4a.top/US_NBC_SPORTS_BOSTON/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_NBC_SPORTS_CALIFORNIA" tvg-name="US: NBC SPORTS CALIFORNIA" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_NBC_SPORTS_CALIFORNIA.png" group-title="US",US: NBC SPORTS CALIFORNIA
+https://na-east-edge01.ic4a.top/US_NBC_SPORTS_CALIFORNIA/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_NBC_SPORTS_PHILADELPHIA" tvg-name="US: NBC SPORTS PHILADELPHIA" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_NBC_SPORTS_PHILADELPHIA.png" group-title="US",US: NBC SPORTS PHILADELPHIA
+https://na-east-edge01.ic4a.top/US_NBC_SPORTS_PHILADELPHIA/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_NESN" tvg-name="US: NESN" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_NESN.png" group-title="US",US: NESN
+https://na-east-edge01.ic4a.top/US_NESN/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_NFL_NETWORK" tvg-name="US: NFL NETWORK" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_NFL_NETWORK.png" group-title="US",US: NFL NETWORK
+https://na-east-edge01.ic4a.top/US_NFL_NETWORK/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_NFL_REDZONE" tvg-name="US: NFL REDZONE" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_NFL_REDZONE.png" group-title="US",US: NFL REDZONE
+https://na-east-edge01.ic4a.top/US_NFL_REDZONE/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_NHL_NETWORK" tvg-name="US: NHL NETWORK" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_NHL_NETWORK.png" group-title="US",US: NHL NETWORK
+https://na-east-edge01.ic4a.top/US_NHL_NETWORK/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_PEACOCK_PREMIER_LEAGUE" tvg-name="US: PEACOCK PREMIER LEAGUE" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_PEACOCK_PREMIER_LEAGUE.png" group-title="US",US: PEACOCK PREMIER LEAGUE
+https://na-east-edge01.ic4a.top/US_PEACOCK_PREMIER_LEAGUE/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_ROOT_SPORTS" tvg-name="US: ROOT SPORTS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_ROOT_SPORTS.png" group-title="US",US: ROOT SPORTS
+https://na-east-edge01.ic4a.top/US_ROOT_SPORTS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_SEC_NETWORK" tvg-name="US: SEC NETWORK" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_SEC_NETWORK.png" group-title="US",US: SEC NETWORK
+https://na-east-edge01.ic4a.top/US_SEC_NETWORK/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_SNY" tvg-name="US: SNY" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_SNY.png" group-title="US",US: SNY
+https://na-east-edge01.ic4a.top/US_SNY/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_SPECTRUM_SPORTSNET" tvg-name="US: SPECTRUM SPORTSNET" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_SPECTRUM_SPORTSNET.png" group-title="US",US: SPECTRUM SPORTSNET
+https://na-east-edge01.ic4a.top/US_SPECTRUM_SPORTSNET/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_TENNIS_CHANNEL" tvg-name="US: TENNIS CHANNEL" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_TENNIS_CHANNEL.png" group-title="US",US: TENNIS CHANNEL
+https://na-east-edge01.ic4a.top/US_TENNIS_CHANNEL/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_TENNIS_CHANNEL_2" tvg-name="US: TENNIS CHANNEL 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_TENNIS_CHANNEL_2.png" group-title="US",US: TENNIS CHANNEL 2
+https://na-east-edge01.ic4a.top/US_TENNIS_CHANNEL_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_THE_COWBOY_CHANNEL" tvg-name="US: THE COWBOY CHANNEL" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_THE_COWBOY_CHANNEL.png" group-title="US",US: THE COWBOY CHANNEL
+https://na-east-edge01.ic4a.top/US_THE_COWBOY_CHANNEL/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_TUDN" tvg-name="US: TUDN" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_TUDN.png" group-title="US",US: TUDN
+https://na-east-edge01.ic4a.top/US_TUDN/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_UFC_FIGHT_PASS" tvg-name="US: UFC FIGHT PASS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_UFC_FIGHT_PASS.png" group-title="US",US: UFC FIGHT PASS
+https://na-east-edge01.ic4a.top/US_UFC_FIGHT_PASS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_UFC_TV" tvg-name="US: UFC TV" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_UFC_TV.png" group-title="US",US: UFC TV
+https://na-east-edge01.ic4a.top/US_UFC_TV/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_USA_NETWORK" tvg-name="US: USA NETWORK" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_USA_NETWORK.png" group-title="US",US: USA NETWORK
+https://na-east-edge01.ic4a.top/US_USA_NETWORK/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_WILLOW" tvg-name="US: WILLOW" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_WILLOW.png" group-title="US",US: WILLOW
+https://na-east-edge01.ic4a.top/US_WILLOW/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_WILLOW_EXTRA" tvg-name="US: WILLOW EXTRA" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_WILLOW_EXTRA.png" group-title="US",US: WILLOW EXTRA
+https://na-east-edge01.ic4a.top/US_WILLOW_EXTRA/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_WWE" tvg-name="US: WWE" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_WWE.png" group-title="US",US: WWE
+https://na-east-edge01.ic4a.top/US_WWE/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="US_YES_NETWORK" tvg-name="US: YES NETWORK" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/us/US_YES_NETWORK.png" group-title="US",US: YES NETWORK
+https://na-east-edge01.ic4a.top/US_YES_NETWORK/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ZA_DSTV_SUPERSPORTS_ACTION" tvg-name="ZA: DSTV SUPERSPORTS ACTION" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/za/ZA_DSTV_SUPERSPORTS_ACTION.png" group-title="ZA",ZA: DSTV SUPERSPORTS ACTION
+https://na-east-edge01.ic4a.top/ZA_DSTV_SUPERSPORTS_ACTION/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ZA_DSTV_SUPERSPORTS_BLITZ" tvg-name="ZA: DSTV SUPERSPORTS BLITZ" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/za/ZA_DSTV_SUPERSPORTS_BLITZ.png" group-title="ZA",ZA: DSTV SUPERSPORTS BLITZ
+https://na-east-edge01.ic4a.top/ZA_DSTV_SUPERSPORTS_BLITZ/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ZA_DSTV_SUPERSPORTS_CRICKET" tvg-name="ZA: DSTV SUPERSPORTS CRICKET" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/za/ZA_DSTV_SUPERSPORTS_CRICKET.png" group-title="ZA",ZA: DSTV SUPERSPORTS CRICKET
+https://na-east-edge01.ic4a.top/ZA_DSTV_SUPERSPORTS_CRICKET/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ZA_DSTV_SUPERSPORTS_FOOTBALL" tvg-name="ZA: DSTV SUPERSPORTS FOOTBALL" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/za/ZA_DSTV_SUPERSPORTS_FOOTBALL.png" group-title="ZA",ZA: DSTV SUPERSPORTS FOOTBALL
+https://na-east-edge01.ic4a.top/ZA_DSTV_SUPERSPORTS_FOOTBALL/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ZA_DSTV_SUPERSPORTS_GOLF" tvg-name="ZA: DSTV SUPERSPORTS GOLF" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/za/ZA_DSTV_SUPERSPORTS_GOLF.png" group-title="ZA",ZA: DSTV SUPERSPORTS GOLF
+https://na-east-edge01.ic4a.top/ZA_DSTV_SUPERSPORTS_GOLF/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ZA_DSTV_SUPERSPORTS_GRANDSTAND" tvg-name="ZA: DSTV SUPERSPORTS GRANDSTAND" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/za/ZA_DSTV_SUPERSPORTS_GRANDSTAND.png" group-title="ZA",ZA: DSTV SUPERSPORTS GRANDSTAND
+https://na-east-edge01.ic4a.top/ZA_DSTV_SUPERSPORTS_GRANDSTAND/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ZA_DSTV_SUPERSPORTS_LA_LIGA" tvg-name="ZA: DSTV SUPERSPORTS LA LIGA" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/za/ZA_DSTV_SUPERSPORTS_LA_LIGA.png" group-title="ZA",ZA: DSTV SUPERSPORTS LA LIGA
+https://na-east-edge01.ic4a.top/ZA_DSTV_SUPERSPORTS_LA_LIGA/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ZA_DSTV_SUPERSPORTS_MAXIMO" tvg-name="ZA: DSTV SUPERSPORTS MAXIMO" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/za/ZA_DSTV_SUPERSPORTS_MAXIMO.png" group-title="ZA",ZA: DSTV SUPERSPORTS MAXIMO
+https://na-east-edge01.ic4a.top/ZA_DSTV_SUPERSPORTS_MAXIMO/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ZA_DSTV_SUPERSPORTS_MOTORSPORT" tvg-name="ZA: DSTV SUPERSPORTS MOTORSPORT" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/za/ZA_DSTV_SUPERSPORTS_MOTORSPORT.png" group-title="ZA",ZA: DSTV SUPERSPORTS MOTORSPORT
+https://na-east-edge01.ic4a.top/ZA_DSTV_SUPERSPORTS_MOTORSPORT/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ZA_DSTV_SUPERSPORTS_PREMIER_LEAGUE" tvg-name="ZA: DSTV SUPERSPORTS PREMIER LEAGUE" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/za/ZA_DSTV_SUPERSPORTS_PREMIER_LEAGUE.png" group-title="ZA",ZA: DSTV SUPERSPORTS PREMIER LEAGUE
+https://na-east-edge01.ic4a.top/ZA_DSTV_SUPERSPORTS_PREMIER_LEAGUE/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ZA_DSTV_SUPERSPORTS_RUGBY" tvg-name="ZA: DSTV SUPERSPORTS RUGBY" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/za/ZA_DSTV_SUPERSPORTS_RUGBY.png" group-title="ZA",ZA: DSTV SUPERSPORTS RUGBY
+https://na-east-edge01.ic4a.top/ZA_DSTV_SUPERSPORTS_RUGBY/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ZA_DSTV_SUPERSPORTS_TENNIS" tvg-name="ZA: DSTV SUPERSPORTS TENNIS" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/za/ZA_DSTV_SUPERSPORTS_TENNIS.png" group-title="ZA",ZA: DSTV SUPERSPORTS TENNIS
+https://na-east-edge01.ic4a.top/ZA_DSTV_SUPERSPORTS_TENNIS/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ZA_DSTV_SUPERSPORTS_VARIETY_1" tvg-name="ZA: DSTV SUPERSPORTS VARIETY 1" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/za/ZA_DSTV_SUPERSPORTS_VARIETY_1.png" group-title="ZA",ZA: DSTV SUPERSPORTS VARIETY 1
+https://na-east-edge01.ic4a.top/ZA_DSTV_SUPERSPORTS_VARIETY_1/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ZA_DSTV_SUPERSPORTS_VARIETY_2" tvg-name="ZA: DSTV SUPERSPORTS VARIETY 2" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/za/ZA_DSTV_SUPERSPORTS_VARIETY_2.png" group-title="ZA",ZA: DSTV SUPERSPORTS VARIETY 2
+https://na-east-edge01.ic4a.top/ZA_DSTV_SUPERSPORTS_VARIETY_2/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ZA_DSTV_SUPERSPORTS_VARIETY_3" tvg-name="ZA: DSTV SUPERSPORTS VARIETY 3" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/za/ZA_DSTV_SUPERSPORTS_VARIETY_3.png" group-title="ZA",ZA: DSTV SUPERSPORTS VARIETY 3
+https://na-east-edge01.ic4a.top/ZA_DSTV_SUPERSPORTS_VARIETY_3/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
+#EXTINF:-1 tvg-id="ZA_DSTV_SUPERSPORTS_VARIETY_4" tvg-name="ZA: DSTV SUPERSPORTS VARIETY 4" tvg-logo="https://cdn.lb.debridio.com/addon-ic4a/logos/za/ZA_DSTV_SUPERSPORTS_VARIETY_4.png" group-title="ZA",ZA: DSTV SUPERSPORTS VARIETY 4
+https://na-east-edge01.ic4a.top/ZA_DSTV_SUPERSPORTS_VARIETY_4/index.m3u8?token=d3cdb90a5ffda53dc5564d5c51b7985b
